@@ -1,0 +1,6 @@
+{
+    "sonarlint.connectedMode.project": {
+        "connectionId": "https-test-modusoperandi-com-sonar",
+        "projectKey": "logen"
+    }
+}

@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Opowers/Desktop/LOGEN/**)"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+Stop the project:
+
+cd "c:\Users\Opowers\Desktop\LOGEN\Real Keycloak\logen-deployment"
+docker compose -f docker-compose.yml -f docker-compose.dev.yml down
+
+Start the project:
+
+cd "c:\Users\Opowers\Desktop\LOGEN\Real Keycloak\logen-deployment"
+docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d
+Check status:
+
+docker ps
+View logs (if something isn't working):
+
+docker logs ems
+docker logs auth
+URL: https://mo11585.modusoperandi.com/logen
+
+Login: mike.gill / mgill
+
+All tgh
+cd logen-deployment
+docker compose down
+docker compose up -d --build
